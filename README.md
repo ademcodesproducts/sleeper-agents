@@ -5,7 +5,7 @@ Safety Training"** (Hubinger et al., 2024) at small scale, for the Berkeley AI
 Safety DeCal final project. All compute runs on [Modal](https://modal.com)
 (L40S GPUs); all models are open-weight.
 
-## What was replicated
+## Replicated?
 
 Two backdoors from the paper, installed via supervised fine-tuning:
 
